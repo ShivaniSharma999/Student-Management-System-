@@ -17,6 +17,6 @@ A Java-based console application for managing student records and grades.
 - Arrays
 - Scanner Class
 
-Project Purpose
+Project Purpose-
 This project helps in understanding core Java concepts like classes, objects, arrays, loops, and data management using ArrayList.
 
